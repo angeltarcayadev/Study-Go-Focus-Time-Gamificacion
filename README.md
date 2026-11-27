@@ -21,6 +21,7 @@ Aplicación de productividad para estudiantes: temporizador de foco, **gamificac
 [![Portafolio](https://img.shields.io/badge/Ver_en-mi_portafolio-E02D2D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://angeltarcaya.vercel.app/proyectos/studygo/)
 [![Cómo ejecutarla](https://img.shields.io/badge/C%C3%B3mo-ejecutarla-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=101010)](#cómo-ejecutarlo)
 
+<!-- Capturas: subí inicio.png, estadisticas.png y logros.png a la carpeta docs/ y borrá estas dos líneas de comentario para mostrarlas.
 ## 📸 Capturas
 
 <p align="center">
@@ -28,6 +29,7 @@ Aplicación de productividad para estudiantes: temporizador de foco, **gamificac
   <img src="docs/estadisticas.png" alt="Estadísticas y mapa de calor de estudio" width="30%">
   <img src="docs/logros.png" alt="Camino de logros con la evolución del cubo" width="30%">
 </p>
+-->
 
 ## 🚀 Características Principales
 
